@@ -26,7 +26,8 @@ authors:
   - name: "Thomas Clauss"
   - name: "Holger Steinmetz"
 profile-pubs: ["lampe"]
-image: ""
+featured: true
+image: "featured.jpg"
 cite: ""
 page-layout: custom
 section-divs: false
@@ -46,6 +47,7 @@ resources:
 ::: {.profile-page}
 
 ::: {.profile-sidebar}
+![Technological Innovations of Hidden Champions: Evidence fro...](featured.jpg){.profile-avatar .detail-image}
 
 ::: {.pub-meta}
 - {{< fa file-lines >}} Journal Article

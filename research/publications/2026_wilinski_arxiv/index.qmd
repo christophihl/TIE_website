@@ -25,7 +25,6 @@ authors:
   - name: "Jonas Wilinski"
     internal: "wilinski"
 profile-pubs: ["wilinski"]
-featured: TRUE
 image: "featured.jpeg"
 cite: ""
 page-layout: custom
