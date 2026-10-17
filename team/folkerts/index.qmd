@@ -1,0 +1,127 @@
+---
+title: "Jelto Folkerts"
+surname: "Folkerts"
+description: "Doctoral Student"
+image: avatar.jpg
+page-layout: custom
+section-divs: false
+toc: false
+css: /theme/page.css
+
+user-group: "Current Members"
+weight: 10
+
+interests:
+  - Venture Capital
+  - Technology Entrepreneurship (esp. Energy, Climate Tech, Deep Tech)
+  - Social Analytics
+  - Environmental Sustainability Assessment
+  - Intellectual Property
+
+education:
+  - position: "Project Lead – Renewable Energy Infrastructure"
+    institution: "Folkerts Good Energy GmbH, Germany"
+    year: "2026 - current"
+  - position: "PhD in Management & Engineering"
+    institution: "Hamburg University of Technology, Germany"
+    year: "2025 - current"
+  - position: "Senior Manager IP, Innovation & Sustainability"
+    institution: "TWAICE Technologies, Germany"
+    year: "2021 - 2025"
+  - position: "Innovation Consultant & Project Manager"
+    institution: "ITONICS GmbH, Germany"
+    year: "2021"
+  - position: "Master's Thesis – Strategic IP Management"
+    institution: "University of Cambridge, United Kingdom"
+    year: "2019 - 2020"
+  - position: "Working Student – Open Innovation, Technology/Venture Scouting & Patent Management"
+    institution: "BMW Group, Germany"
+    year: "2019"
+  - position: "Semester Abroad (Master)"
+    institution: "KTH Royal Institute of Technology, Stockholm, Sweden"
+    year: "2018 - 2019"
+  - position: "Master of Science in Management & Technology – Mechanical Engineering & Innovation Management and Entrepreneurship"
+    institution: "Technical University of Munich, Germany"
+    year: "2017 - 2020"
+  - position: "Bachelor's Thesis – Magnetocaloric Cooling Systems: Techno-Economic Analysis"
+    institution: "Fraunhofer Institute IFAM, Germany"
+    year: "2016 - 2017"
+  - position: "Intern Project & Innovation Management – Industrial X-Ray"
+    institution: "COMET AG, Switzerland"
+    year: "2016"
+  - position: "Intern Process Management"
+    institution: "Enercon Windenergiekomponentenfertigung Austria GmbH, Austria"
+    year: "2016"
+  - position: "Semester Abroad (Bachelor)"
+    institution: "British Columbia Institute of Technology, Vancouver, Canada"
+    year: "2015 - 2016"
+  - position: "Bachelor of Engineering in Industrial Engineering"
+    institution: "University of Applied Sciences Bremen, Germany"
+    year: "2013 - 2017"
+resources:
+  - ../../assets/images/banners/team.jpg
+---
+
+::: {.page-header style="background-image: url('../../assets/images/banners/team.jpg');"}
+[Team]{.page-header__title}
+
+[&copy; [Anne Gärtner](https://www.gaertner-photo.de)]{.backimage-caption}
+:::
+
+::: {.content-section}
+::: {.content-block}
+::: {.profile-page}
+
+::: {.profile-sidebar}
+![Jelto Folkerts](avatar.jpg){.profile-avatar}
+
+::: {.profile-contact}
+- {{< fa building >}} Building Q Room 1.010
+- {{< fa envelope >}} jelto.folkerts@tuhh.de
+:::
+
+::: {.profile-social}
+[{{< fa envelope >}}](mailto:jelto.folkerts@tuhh.de "Email") [{{< fa brands linkedin >}}](https://www.linkedin.com/in/jelto-folkerts/ "LinkedIn")
+:::
+
+:::
+
+::: {.profile-main}
+
+## Biography
+
+My research focuses on impact venture capital and the environmental impact measurement of startups and portfolio companies through an organizational theory lens and social analytics.
+
+## Research Interests
+
+::: {.profile-interests}
+- Venture Capital
+- Technology Entrepreneurship (esp. Energy, Climate Tech, Deep Tech)
+- Social Analytics
+- Environmental Sustainability Assessment
+- Intellectual Property
+:::
+
+## Appointments & Education
+
+::: {.profile-education}
+- [Project Lead – Renewable Energy Infrastructure]{.profile-education__position}<br>[Folkerts Good Energy GmbH, Germany]{.profile-education__institution}<br>[2026 - current]{.profile-education__year}
+- [PhD in Management & Engineering]{.profile-education__position}<br>[Hamburg University of Technology, Germany]{.profile-education__institution}<br>[2025 - current]{.profile-education__year}
+- [Senior Manager IP, Innovation & Sustainability]{.profile-education__position}<br>[TWAICE Technologies, Germany]{.profile-education__institution}<br>[2021 - 2025]{.profile-education__year}
+- [Innovation Consultant & Project Manager]{.profile-education__position}<br>[ITONICS GmbH, Germany]{.profile-education__institution}<br>[2021]{.profile-education__year}
+- [Master's Thesis – Strategic IP Management]{.profile-education__position}<br>[University of Cambridge, United Kingdom]{.profile-education__institution}<br>[2019 - 2020]{.profile-education__year}
+- [Working Student – Open Innovation, Technology/Venture Scouting & Patent Management]{.profile-education__position}<br>[BMW Group, Germany]{.profile-education__institution}<br>[2019]{.profile-education__year}
+- [Semester Abroad (Master)]{.profile-education__position}<br>[KTH Royal Institute of Technology, Stockholm, Sweden]{.profile-education__institution}<br>[2018 - 2019]{.profile-education__year}
+- [Master of Science in Management & Technology – Mechanical Engineering & Innovation Management and Entrepreneurship]{.profile-education__position}<br>[Technical University of Munich, Germany]{.profile-education__institution}<br>[2017 - 2020]{.profile-education__year}
+- [Bachelor's Thesis – Magnetocaloric Cooling Systems: Techno-Economic Analysis]{.profile-education__position}<br>[Fraunhofer Institute IFAM, Germany]{.profile-education__institution}<br>[2016 - 2017]{.profile-education__year}
+- [Intern Project & Innovation Management – Industrial X-Ray]{.profile-education__position}<br>[COMET AG, Switzerland]{.profile-education__institution}<br>[2016]{.profile-education__year}
+- [Intern Process Management]{.profile-education__position}<br>[Enercon Windenergiekomponentenfertigung Austria GmbH, Austria]{.profile-education__institution}<br>[2016]{.profile-education__year}
+- [Semester Abroad (Bachelor)]{.profile-education__position}<br>[British Columbia Institute of Technology, Vancouver, Canada]{.profile-education__institution}<br>[2015 - 2016]{.profile-education__year}
+- [Bachelor of Engineering in Industrial Engineering]{.profile-education__position}<br>[University of Applied Sciences Bremen, Germany]{.profile-education__institution}<br>[2013 - 2017]{.profile-education__year}
+:::
+
+:::
+
+:::
+:::
+:::
