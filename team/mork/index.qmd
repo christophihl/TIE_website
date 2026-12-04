@@ -62,7 +62,7 @@ listing:
 
 ::: {.profile-contact}
 - {{< fa building >}} Building Q Room 1.012
-- {{< fa phone >}} +49 40 42878-4741
+- {{< fa phone >}} +49 40 30601-4741
 - {{< fa envelope >}} oliver.mork@tuhh.de
 :::
 

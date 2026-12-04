@@ -60,7 +60,7 @@ listing:
 
 ::: {.profile-contact}
 - {{< fa building >}} Building Q Room 1.008
-- {{< fa phone >}} +49 40 42878-4744
+- {{< fa phone >}} +49 40 30601-4744
 - {{< fa envelope >}} ca.brueckmann@tuhh.de
 :::
 

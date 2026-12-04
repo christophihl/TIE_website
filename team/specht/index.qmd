@@ -61,7 +61,7 @@ listing:
 
 ::: {.profile-contact}
 - {{< fa building >}} Building Q Room 1.031
-- {{< fa phone >}} +49 40 42878-4743
+- {{< fa phone >}} +49 40 30601-4743
 - {{< fa envelope >}} oliver.specht@tuhh.de
 :::
 

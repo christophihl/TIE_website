@@ -69,7 +69,7 @@ listing:
 
 ::: {.profile-contact}
 - {{< fa building >}} Building Q Room 1.032
-- {{< fa phone >}} +49 40 42878-4738
+- {{< fa phone >}} +49 40 30601-4738
 - {{< fa envelope >}} jonas.wilinski@tuhh.de
 :::
 
