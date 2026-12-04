@@ -61,7 +61,7 @@ listing:
 
 ::: {.profile-contact}
 - {{< fa building >}} Building Q Room 1.010
-- {{< fa phone >}} +49 40 42878-4774
+- {{< fa phone >}} +49 40 30601-4774
 - {{< fa envelope >}} jens.heckmann@tuhh.de
 :::
 

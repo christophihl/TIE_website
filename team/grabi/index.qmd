@@ -62,7 +62,7 @@ resources:
 
 ::: {.profile-contact}
 - {{< fa building >}} Building Q Room 1.034
-- {{< fa phone >}} +49 40 42878-4765
+- {{< fa phone >}} +49 40 30601-4765
 - {{< fa envelope >}} birgit.grabi@tuhh.de
 :::
 

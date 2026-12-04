@@ -138,7 +138,7 @@ Whether you are exploring a new business model, validating an innovation idea, b
 <li>{{< fa building >}} Institute of Entrepreneurship (TIE)</li>
 <li>{{< fa location-dot >}} Am Irrgarten 3–9, 21073 Hamburg</li>
 <li>{{< fa door-open >}} Building Q, Office 134, 1st floor</li>
-<li>{{< fa phone >}} +49 (0)40 42878-3226</li>
+<li>{{< fa phone >}} +49 (0)40 30601-3226</li>
 <li>{{< fa envelope >}} <a href="mailto:startup.engineer@tuhh.de">startup.engineer@tuhh.de</a></li>
 <li>{{< fa brands linkedin >}} <a href="https://www.linkedin.com/school/tuaborgs/" target="_blank" rel="noopener">LinkedIn</a></li>
 </ul>
